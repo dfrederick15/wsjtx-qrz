@@ -1,0 +1,8 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=WSJT-X QRZ Uploader
+Comment=Upload WSJT-X logged QSOs to QRZ.com
+Exec=wsjtx-qrz
+Icon=network-transmit
+Categories=HamRadio;Network;
